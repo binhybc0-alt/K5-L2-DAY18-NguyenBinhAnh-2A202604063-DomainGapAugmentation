@@ -1,0 +1,1 @@
+{"note": "Giu 200 anh synth nhu thu1 va chi them augmentation don gian (lat ngang, bien doi mau HSV va ty le) de giam overfitting.", "real": 1, "synth": {"count": 200}, "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.3, "scale": 0.2}, "offline": {}, "iterations": 400, "imgsz": 480, "freeze": 10}

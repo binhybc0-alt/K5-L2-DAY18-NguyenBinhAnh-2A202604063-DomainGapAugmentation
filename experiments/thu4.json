@@ -1,0 +1,1 @@
+{"note": "Thu augmentation nang cao bang chuyen phong cach mau FDA tu anh that va dan vat the nho (paste_car, paste_person) len anh mo phong.", "real": 1, "synth": {"count": 200}, "augment": {}, "offline": {"copies": 1, "apply_to": "synth", "style": "fda", "paste_car": 2, "paste_person": 2}, "iterations": 400, "imgsz": 480, "freeze": 10}
