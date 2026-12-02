@@ -1,0 +1,91 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Ket hop lap lai anh that (real=3), augmentation don gian va chuyen mau FDA + dan vat the voi 600 buoc de toi da hoa AP50 tren anh that.",
+    "real": 3,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_s": 0.5,
+      "hsv_v": 0.3,
+      "scale": 0.2,
+      "mosaic": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_car": 2,
+      "paste_person": 2
+    },
+    "iterations": 600,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 200,
+    "augmented": 200
+  },
+  "device": "0",
+  "train_seconds": 107,
+  "labels": "217833c7486f",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 11,
+        "fp": 9,
+        "ap50": 47.4,
+        "recall": 52.4,
+        "precision": 55.0
+      },
+      "car": {
+        "support": 87,
+        "tp": 56,
+        "fp": 21,
+        "ap50": 69.3,
+        "recall": 64.4,
+        "precision": 72.7
+      },
+      "all": {
+        "support": 108,
+        "tp": 67,
+        "fp": 30,
+        "ap50": 58.3,
+        "recall": 62.0,
+        "precision": 69.1
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}
